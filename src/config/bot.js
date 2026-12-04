@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "", // required by Discord API, not shown in the client
-        state: "Watching Over Sparky Smp"
+        state: "Watching Over Sparky Smp."
         ",     // this is what people actually see
         type: 3,               // Custom
       },
