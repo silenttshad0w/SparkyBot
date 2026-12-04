@@ -23,7 +23,7 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Watching Over Sparky Smp", // required by Discord API, not shown in the client
+        name: "", // required by Discord API, not shown in the client
         state: "Watching Over Sparky Smp"
         ",     // this is what people actually see
         type: 3,               // Custom
